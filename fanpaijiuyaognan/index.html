@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>反派就要G男主晚十六_反派就要G男主晚十六衍生解析_番外档案与同人企划</title>
+<meta name="description" content="反派就要G男主晚十六专属档案站：收录晚十六衍生正剧解析、角色关系图、番外篇章、结局走向与同人企划资讯，为读者提供角色解读与篇章索引。">
+<meta name="keywords" content="反派就要G男主晚十六,晚十六,反派就要G男主,番外档案,角色解析">
+<meta property="og:title" content="反派就要G男主晚十六_反派就要G男主晚十六衍生解析_番外档案与同人企划">
+<meta property="og:description" content="反派就要G男主晚十六专属档案站：正剧解析、角色关系、番外篇章与同人企划资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://late16-fan.example.com/">
+<style>
+:root{
+  --ink:#1a2238;
+  --ink-2:#3d4763;
+  --muted:#6b7391;
+  --brand:#5b4bd6;
+  --brand-2:#8a6ef0;
+  --brand-soft:#efeaff;
+  --accent:#e0479e;
+  --accent-soft:#ffe8f3;
+  --line:#e3e6f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,34,56,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:8px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+::selection{background:var(--brand);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.6rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;font-weight:800;
+  font-size:1.02rem;letter-spacing:.02em;color:var(--ink);text-decoration:none;flex-shrink:0;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;letter-spacing:-.02em;
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:2.6rem;height:2.4rem;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;cursor:pointer;padding:0 .6rem;
+}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{display:none;width:100%}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;display:flex;flex-direction:column;gap:.2rem;margin:.4rem 0 0;padding:0}
+.main-nav a{
+  display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60vw 40vw at 85% 0%, rgba(224,71,158,.16), transparent 70%),
+    radial-gradient(50vw 36vw at 5% 10%, rgba(91,75,214,.18), transparent 70%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+  padding:2.4rem 0 2.6rem;
+}
+.hero-grid{display:grid;gap:1.8rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
+.badge{
+  display:inline-block;padding:.24rem .7rem;border-radius:999px;font-size:.78rem;font-weight:700;
+  background:var(--brand-soft);color:#4638ad;border:1px solid #dcd3ff;
+}
+.badge.pink{background:var(--accent-soft);color:#b12b74;border-color:#ffd0e6}
+h1{
+  font-size:1.72rem;line-height:1.35;margin:.2rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--ink-2);font-size:1rem;margin:0 0 1.2rem;max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.2rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,214,.36);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
+.hero-stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.7rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.15rem;color:var(--brand)}
+.hero-stats span{font-size:.76rem;color:var(--muted)}
+
+/* section common */
+section{padding:2.6rem 0}
+.sec-head{margin-bottom:1.5rem;max-width:44rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:1.4rem;line-height:1.4;margin:.1rem 0 .5rem}
+h3{font-size:1.08rem;margin:0 0 .45rem;line-height:1.45}
+.sec-desc{color:var(--muted);margin:0;font-size:.96rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.card-pad{padding:1.3rem}
+
+/* overview grid */
+.grid-auto{display:grid;gap:1rem;grid-template-columns:1fr}
+.info-card{padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.info-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(26,34,56,.12);border-color:#d5ccff}
+.info-card .num{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.info-card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* chapters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chapter-list{display:grid;gap:1rem}
+.chapter{
+  padding:1.2rem;display:grid;gap:.9rem;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.chapter:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(26,34,56,.1)}
+.chapter figure{margin:0;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.chapter figure img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.chapter-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.5rem}
+.tag{font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;background:#f1f2f9;color:var(--ink-2)}
+.chapter p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.like-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:.36rem .8rem;font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#ffc2de;color:#b12b74}
+.mini-btn.saved{background:var(--brand-soft);border-color:#d5ccff;color:#4638ad}
+.hidden{display:none !important}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;counter-reset:step}
+.tl-item{
+  position:relative;padding:1.1rem 1.2rem 1.1rem 3.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.tl-item::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.15rem;
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.tl-item h3{margin-bottom:.3rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* relationship */
+.rel-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.rel-card{padding:1.2rem;display:flex;gap:.9rem;align-items:flex-start;transition:.2s}
+.rel-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(26,34,56,.1)}
+.rel-avatar{width:3.2rem;height:3.2rem;border-radius:50%;flex:0 0 auto;overflow:hidden;border:2px solid var(--brand-soft)}
+.rel-avatar img{width:100%;height:100%;object-fit:cover}
+.rel-card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;
+}
+.faq-q:hover{background:#fafaff}
+.faq-q .ico{flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.9rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#241c4d,#3a2c86 45%,#8a2c6e);
+  color:#fff;border-radius:22px;padding:2rem 1.4rem;text-align:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e6e1ff;max-width:42rem;margin:0 auto 1.2rem;font-size:.96rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.cta-band .btn-primary{background:#fff;color:#3a2c86;box-shadow:none}
+.cta-band .btn-primary:hover{box-shadow:0 10px 24px rgba(0,0,0,.25)}
+
+/* footer */
+.site-footer{background:#141a2e;color:#c8cde0;padding:2.2rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.98rem}
+.site-footer p{font-size:.88rem;margin:.2rem 0 .6rem;color:#a7aec8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#c8cde0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #2a3350;margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8b94b3;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:#1a2238;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:0 12px 28px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;font-weight:800;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,26,46,.6);display:none;
+  place-items:center;padding:1rem;z-index:120;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:32rem;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.field{display:grid;gap:.35rem;margin-bottom:.85rem}
+.field label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfbfe;
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand-2);background:#fff}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.4rem}
+
+/* responsive */
+@media (min-width:768px){
+  .header-inner{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .main-nav{display:block;width:auto;margin-left:auto}
+  .main-nav ul{flex-direction:row;gap:.25rem;margin:0}
+  .main-nav a{padding:.45rem .8rem}
+  h1{font-size:2.3rem}
+  section{padding:3.4rem 0}
+  h2{font-size:1.75rem}
+  .hero{padding:3.4rem 0 3.2rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:2.4rem}
+  .grid-auto{grid-template-columns:repeat(2,1fr)}
+  .chapter{grid-template-columns:minmax(0,240px) 1fr;align-items:center}
+  .rel-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+  .cta-band{padding:2.8rem 2rem}
+}
+@media (min-width:1024px){
+  .grid-auto{grid-template-columns:repeat(4,1fr)}
+  .rel-grid{grid-template-columns:repeat(3,1fr)}
+  h1{font-size:2.7rem}
+  .chapter{grid-template-columns:minmax(0,280px) 1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"反派就要G男主晚十六",
+      "url":"https://late16-fan.example.com/",
+      "description":"反派就要G男主晚十六专属档案站，收录晚十六衍生正剧解析、角色关系图、番外篇章与同人企划资讯。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "name":"反派就要G男主晚十六",
+      "description":"围绕反派就要G男主晚十六展开的角色档案、篇章解析与读者共创企划。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="反派就要G男主晚十六 首页">
+      <span class="logo-mark" aria-hidden="true">晚十六</span>
+      <span>反派就要G男主晚十六</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#archive">档案总览</a></li>
+        <li><a href="#chapters">篇章索引</a></li>
+        <li><a href="#timeline">剧情走向</a></li>
+        <li><a href="#relations">人物关系</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">共创入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">反派就要G男主晚十六</span>
+          <span class="badge pink">角色档案 · 篇章解析</span>
+          <span class="badge">更新至 2026 年冬</span>
+        </div>
+        <h1 id="heroTitle">反派就要G男主晚十六：<em>一份写给夜行者的反派档案</em></h1>
+        <p class="lede">
+          在「反派就要G男主晚十六」的世界里，晚十六不是等待被救赎的配角，而是把剧本按在自己掌心的那个人。这里汇集了围绕晚十六展开的正剧解析、番外篇章、人物关系网络与读者共创企划，帮助每一位新读者从第一章开始读懂这条暗线，也让老读者在重读时发现被忽略的伏笔。我们不剧透式地复述剧情，而是把每一处情绪转折、每一次立场交换拆开来看，让「反派就要G男主晚十六」这个命题经得起反复推敲。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">进入档案总览</a>
+          <a class="btn btn-ghost" href="#chapters">查看篇章索引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>核心篇章档案</span></div>
+          <div><strong>9</strong><span>人物关系节点</span></div>
+          <div><strong>24</strong><span>已收录读者提问</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="夜色中的山脊与灯火，象征反派就要G男主晚十六故事里的暗线与孤行" loading="eager" width="1200" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Archive Overview</span>
+        <h2 id="archiveTitle">反派就要G男主晚十六 · 档案总览</h2>
+        <p class="sec-desc">四个维度读懂晚十六：他的位置、他的手段、他的边界，以及他为什么能撑起「反派就要G男主晚十六」这条叙事主轴。</p>
+      </div>
+      <div class="grid-auto">
+        <article class="card info-card">
+          <div class="num">01</div>
+          <h3>立场坐标</h3>
+          <p>晚十六的立场并非天平的任一端，而是压在支点上的那只手。他让正邪两方的力量始终保持一种危险的平衡，任何一方的越界都会被他当成剧本外的手写改动，随手划掉。理解这一点，才理解「反派就要G男主晚十六」的真正含义。</p>
+        </article>
+        <article class="card info-card">
+          <div class="num">02</div>
+          <h3>手段与代价</h3>
+          <p>他习惯用信息差做武器，把对手最确信的东西变成对方无法回避的陷阱。每一次布局都伴随可见的代价：信任被消耗、盟友被推远、退路被自己拆掉。这种「赢得难看」的写法，正是晚十六区别于脸谱化反派的地方。</p>
+        </article>
+        <article class="card info-card">
+          <div class="num">03</div>
+          <h3>边界与信条</h3>
+          <p>晚十六有两条不越的红线：不伤害手无寸铁者，不为赢而毁掉所有证据。前者让他保留人性刻度，后者让他始终处在「可以被理解」的位置。读者讨论「反派就要G男主晚十六」时，最常引用的正是这两条信条。</p>
+        </article>
+        <article class="card info-card">
+          <div class="num">04</div>
+          <h3>叙事功能</h3>
+          <p>作为主线推动者，晚十六承担了提供冲突、制造悬念、反照主角三重功能。他越像「反派」，故事的道德讨论就越有张力；他越像普通人，读者对「反派就要G男主晚十六」的共鸣就越强。两种解读同时成立，才是这组设定的魅力所在。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Chapter Index</span>
+        <h2 id="chaptersTitle">反派就要G男主晚十六 · 篇章索引</h2>
+        <p class="sec-desc">按主题筛选篇章，查看每一段剧情的核心矛盾与晚十六在其中扮演的位置。点击爱心可留下你的阅读反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="篇章主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部篇章</button>
+        <button class="chip" data-filter="布局" aria-pressed="false">布局</button>
+        <button class="chip" data-filter="对决" aria-pressed="false">对决</button>
+        <button class="chip" data-filter="反转" aria-pressed="false">反转</button>
+        <button class="chip" data-filter="番外" aria-pressed="false">番外</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+
+        <article class="card card-pad chapter" data-cat="布局">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80" alt="林中岔路与雾气，对应对照反派就要G男主晚十六第一章的多线布局" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">布局</span><span class="tag">第一章</span>
+            </div>
+            <h3>雾林岔路：三条线同时开始移动</h3>
+            <p>第一章最关键的动作不是交手，而是晚十六在同一夜里递出三封措辞不同的信。他并不指望三封信都生效，他要的是三封信互相查证时留下的时间差。读者初读常以为这是巧合，重读才会发现，「反派就要G男主晚十六」的第一枚棋子早在开场十分钟前就已落下。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-pad chapter" data-cat="对决">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="山顶云海与晨光，象征反派就要G男主晚十六第二章的立场对决场景" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">对决</span><span class="tag">第二章</span>
+            </div>
+            <h3>石阶之上：谁先开口谁先输</h3>
+            <p>第二章的高潮是一场持续不到五分钟的正面交锋。晚十六全程没有提高音量，只是把对方最不愿被提及的旧事按时间顺序排好，一条条念出来。这种「冷静的残忍」让「反派就要G男主晚十六」的评价出现分水岭：有人觉得他过分，有人认为这正是他后来越来越被理解的原因。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="214">♡ <span>214</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-pad chapter" data-cat="反转">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=80" alt="旧式钟表与光影交错，对应反派就要G男主晚十六第三章的时间线反转" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">反转</span><span class="tag">第三章</span>
+            </div>
+            <h3>倒转的钟：被提前写下的结局</h3>
+            <p>第三章把整条时间线翻了个面。读者以为的「事后补救」，其实在故事开始前就已安排妥当；而晚十六表现出的迟疑，也第一次被重新解释成他唯一一次主动留出的空隙。围绕「反派就要G男主晚十六」的讨论中，第三章的时钟意象被引用得最多，因为它同时代表胜利与失控。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="176">♡ <span>176</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-pad chapter" data-cat="布局 对决">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80" alt="逆光下的枝叶剪影，对应反派就要G男主晚十六第四章的暗线清算" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">布局</span><span class="tag">对决</span><span class="tag">第四章</span>
+            </div>
+            <h3>清算日：把旧账一次结清</h3>
+            <p>第四章让前几章埋下的所有小伏笔集中兑现。晚十六没有新招，他只是把别人以为已经失效的旧安排重新启动。这一章最值得注意的细节是，他给每个对手都留了体面的退场方式——于是「反派就要G男主晚十六」的评价开始出现另一种声音：他其实一直在控制伤害的上限。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="189">♡ <span>189</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-pad chapter" data-cat="反转">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="黄昏天空与云层，象征反派就要G男主晚十六第五章的身份反转" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">反转</span><span class="tag">第五章</span>
+            </div>
+            <h3>替身证词：谁在替谁说话</h3>
+            <p>第五章借一场证词推翻了前四章建立的因果认知。晚十六之所以能一直赢，不是因为他算得准，而是因为他早就接受了「自己可能是被书写出来的那一个」。这一章的落点非常克制：他没有崩溃，只是把外套扣好，继续往前走。不少人说，读完这里才真正明白「反派就要G男主晚十六」的宿命感来自哪里。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="241">♡ <span>241</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-pad chapter" data-cat="番外">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=80" alt="黄昏海面与远山，对应反派就要G男主晚十六番外的收束气息" loading="lazy" width="800" height="450">
+          </figure>
+          <div>
+            <div class="chapter-meta">
+              <span class="tag">番外</span><span class="tag">特别篇</span>
+            </div>
+            <h3>长夜之后：迟到的日常</h3>
+            <p>番外把镜头从棋盘上移开，给晚十六补了一段没有对手戏的生活。他照常早起、照常检查门窗、照常把该留的钥匙放回原位。正是这种几乎平淡的细节，让「反派就要G男主晚十六」的人物弧线收束得更有分量：真正的谢幕，是把生活还给一个长期只会布局的人。</p>
+            <div class="like-row">
+              <button class="mini-btn like" type="button" data-count="302">♡ <span>302</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Story Flow</span>
+        <h2 id="timelineTitle">反派就要G男主晚十六 · 剧情走向梳理</h2>
+        <p class="sec-desc">把故事拆成五个阶段，看清晚十六的每一步选择如何把「反派就要G男主晚十六」从设定变成命运。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>启幕：先示弱，再定调</h3>
+          <p>晚十六在第一幕主动放低姿态，让所有人以为他只是一个被推到前台的名字。这一步看似退让，实际是在把所有人的注意力引到错误的方向上，为后面的信息差留足空间。</p>
+        </div>
+        <div class="tl-item">
+          <h3>推进：让对手自己走进局里</h3>
+          <p>第二阶段的晚十六几乎从不正面施压，他只负责提供选择。每个选项都合情合理，但组合起来会把对手带向他早已预判的位置。读者在这一阶段最容易产生「他怎么会知道」的错觉。</p>
+        </div>
+        <div class="tl-item">
+          <h3>转折：第一次承认代价</h3>
+          <p>第三阶段，晚十六罕见地停下了脚步。他不再回避自己造成的伤害，而是逐一确认那些被牺牲掉的关系。这一段让「反派就要G男主晚十六」不再是简单的爽感叙事，而有了道德重量。</p>
+        </div>
+        <div class="tl-item">
+          <h3>高潮：胜负之外，还有归还</h3>
+          <p>决胜阶段的关键并非打击力度，而是归还。晚十六把原本属于别人的东西一件件交还回去，包括名声、位置和选择权。这一步让他的胜利失去了炫耀性，却获得了叙事上的完整。</p>
+        </div>
+        <div class="tl-item">
+          <h3>收束：把结局留下一个开口</h3>
+          <p>结局没有给出彻底的了断。晚十六带着未说出口的话离开，留下一个可以被继续书写的空隙。正因如此，「反派就要G男主晚十六」才具备被反复讨论与再创作的可能。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="relations" aria-labelledby="relationsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Character Map</span>
+        <h2 id="relationsTitle">反派就要G男主晚十六 · 人物关系图</h2>
+        <p class="sec-desc">晚十六的每个关系节点，都对应一种不同的叙事功能。理解这些关系，就理解了他为何必须站在「反派就要G男主晚十六」的位置上。</p>
+      </div>
+      <div class="rel-grid">
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=200&q=80" alt="主角侧脸剪影，对应反派就要G男主晚十六中与晚十六对位的正派角色" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>对位者</h3>
+            <p>她是晚十六唯一无法预判的人，因为她所做的每个决定都不按常理出牌。两人的对抗贯穿全篇，既是棋局，也是彼此理解的唯一入口。</p>
+          </div>
+        </div>
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="女性角色正面照，对应反派就要G男主晚十六中晚十六的旧日同盟" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>旧日同盟</h3>
+            <p>她曾与晚十六并肩，后来率先离场。她不指责他的手段，只质疑他的目标是否还值得。她的离开是晚十六第一次开始怀疑自己答案的时刻。</p>
+          </div>
+        </div>
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="男性角色半身照，对应反派就要G男主晚十六中的知情者角色" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>知情者</h3>
+            <p>整个故事里只有他掌握全部时间线。他既不出手也不阻挠，只在关键处提醒一句。他的存在让观众始终相信：所有安排都会有回报。</p>
+          </div>
+        </div>
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="青年男性肖像，对应反派就要G男主晚十六中的年轻对手角色" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>年轻对手</h3>
+            <p>他与晚十六是镜像关系：同样聪明，同样强硬，却选择把底牌摊开。两人交手的过程，其实是在验证两种完全相反的生存方式哪个更可行。</p>
+          </div>
+        </div>
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="女性侧面肖像，对应反派就要G男主晚十六中的旁观者角色" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>旁观者</h3>
+            <p>她从一开始就站在局外，却比任何人都早看清结局。她不参与、不揭穿，只是在最后递上一杯水和一句提醒，让晚十六意识到有人始终在看着。</p>
+          </div>
+        </div>
+        <div class="card rel-card">
+          <div class="rel-avatar"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="女性角色肖像，对应反派就要G男主晚十六番外中出现的后来者" loading="lazy" width="200" height="200"></div>
+          <div>
+            <h3>后来者</h3>
+            <p>番外里出现的新人物，她并不了解过去的全部真相，却愿意从零开始与晚十六相处。她的出现让「反派就要G男主晚十六」的结局有了被重新书写的余地。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">反派就要G男主晚十六 · 常见疑问</h2>
+        <p class="sec-desc">新读者最常问的四个问题，点击展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>第一次接触「反派就要G男主晚十六」，应该从哪一章开始读？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">建议按篇章索引的顺序从第一章读起。第一章承担了全部设定的铺陈，虽然节奏偏慢，但晚十六的三封信与三条暗线是理解后续所有反转的钥匙。如果想先感受「反派就要G男主晚十六」的张力，也可以先看第二章的对决，再回头补第一章的细节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>晚十六到底算不算传统意义上的反派？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">他更接近「被叙事推到反派位置上的行动者」。他的手段确实具有伤害性，但他始终保留了两条不越的线，并且在决胜阶段主动归还了不属于自己的东西。所以在「反派就要G男主晚十六」这个命题里，他是反派，却是有边界、有代价、可被理解的那种。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>第三章的时间线反转会不会让前面的剧情失去意义？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">不会，反而让前两章有了第二层读法。第三章只是把因果关系重新排序，并未推翻事实。前两章里晚十六那些看起来迟疑的瞬间，在第三章之后会被重新解释为唯一一次主动留出的空隙，这种「重读才能看见」的设计正是全篇最耐看的地方。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>番外《长夜之后》与正文结局是什么关系？</span>
+            <span class="ico" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">番外不是补丁，而是收束。正文结局停在一个开放的位置，番外则把镜头移回日常，让读者看到晚十六在没有对手的情况下如何生活。它不提供新的谜题，只回答一个问题：一个长期只会布局的人，能不能重新学会普通地度过一天。<br>答案写在他照常检查门窗的动作里。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">把你的解读写进「反派就要G男主晚十六」档案</h2>
+        <p>无论是人物小传、篇章重读、关系推演，还是番外补写，我们都欢迎你把自己的版本留在这里。提交的内容会进入本季共创企划的候选清单，并有机会出现在专题首页。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="openJoin">提交投稿意向</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>反派就要G男主晚十六</h3>
+        <p>一份关于晚十六的角色档案与篇章解析站。内容围绕反派就要G男主晚十六的正剧脉络、人物关系与番外展开，帮助读者在重读时发现新线索。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#archive">档案总览</a></li>
+          <li><a href="#chapters">篇章索引</a></li>
+          <li><a href="#timeline">剧情走向</a></li>
+          <li><a href="#relations">人物关系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">共创入口</a></li>
+          <li><a href="mailto:archive@late16.example.com">反馈与建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 反派就要G男主晚十六 · 角色档案站</span>
+      <span>最后整理于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <h3 id="joinModalTitle">投稿意向登记</h3>
+    <p>填写后我们会记录你的创作方向，并在本季共创企划开启时发出邀请。</p>
+    <form id="joinForm" novalidate>
+      <div class="field">
+        <label for="jName">署名</label>
+        <input id="jName" name="name" type="text" placeholder="你希望显示的笔名" required>
+      </div>
+      <div class="field">
+        <label for="jType">投稿类型</label>
+        <select id="jType" name="type">
+          <option>人物小传</option>
+          <option>篇章重读</option>
+          <option>关系推演</option>
+          <option>番外补写</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="jNote">内容简述</label>
+        <textarea id="jNote" name="note" rows="3" placeholder="用一两句话说明你想写的方向"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeJoin">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var chapters=document.querySelectorAll('.chapter');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      chapters.forEach(function(item){
+        var cat=item.getAttribute('data-cat')||'';
+        var match=(f==='all')||cat.indexOf(f)!==-1;
+        item.classList.toggle('hidden',!match);
+        if(match)visible++;
+      });
+      showToast('已筛选「'+(f==='all'?'全部篇章':f)+'」，共 '+visible+' 篇');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?(base+1):base;
+      btn.innerHTML=(liked?'♥ <span>'+(base+1)+'</span>':'♡ <span>'+base+'</span>');
+      showToast(liked?'已为这一篇留下爱心':'已取消爱心');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('已复制本页链接');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('joinModal');
+  var openJoin=document.getElementById('openJoin');
+  var closeJoin=document.getElementById('closeJoin');
+  openJoin.addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('jName').focus();
+  });
+  closeJoin.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('jName').value.trim();
+    if(!name){showToast('请先填写署名');document.getElementById('jName').focus();return;}
+    modal.classList.remove('show');
+    this.reset();
+    showToast('投稿意向已记录，感谢你的参与');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
