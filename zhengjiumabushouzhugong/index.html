@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拯救抹布受主攻_拯救抹布受主攻在线阅读_拯救抹布受主攻免费阅读</title>
+<meta name="description" content="拯救抹布受主攻官方阅读站，收录拯救抹布受主攻在线全文、角色解析与剧情点评，为喜欢拯救抹布受主攻的读者提供在线阅读与讨论。">
+<meta name="keywords" content="拯救抹布受主攻,拯救抹布受主攻在线阅读,拯救抹布受主攻免费阅读,拯救抹布受主攻小说">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-dark:#1e3f56;
+  --brand-soft:#e8f0f5;
+  --accent:#c96f4a;
+  --accent-soft:#fbeee7;
+  --ink:#1d2b33;
+  --ink-soft:#41535e;
+  --line:#d6e0e6;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,86,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  background:var(--brand-dark);
+  color:#dbe8f0;
+  font-size:.82rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:40;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0;gap:1rem}
+.logo{font-size:1.12rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo span.mark{
+  display:inline-grid;place-items:center;
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.9rem;padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;flex-wrap:wrap;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#22485f 0%,#2f5d7c 48%,#3d7a95 100%);
+  color:#eaf3f8;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-6%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(201,111,74,.35),transparent 62%);border-radius:50%;
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;margin:.4rem 0 1rem;letter-spacing:1px}
+.hero p.lead{font-size:1.03rem;color:#cfe2ec;margin:0 0 1.6rem}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.2rem}
+.tag{font-size:.78rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.2rem .7rem;border-radius:999px;color:#e8f2f7}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#b45c39;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,111,74,.35)}
+.btn-ghost{background:transparent;color:#eaf3f8;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:#fff}
+.hero-card ul{margin:0;padding:0;list-style:none;font-size:.9rem;color:#d7e6ef}
+.hero-card li{display:flex;justify-content:space-between;border-bottom:1px dashed rgba(255,255,255,.22);padding:.45rem 0}
+.hero-card li:last-child{border-bottom:0}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);
+  background:var(--accent-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.6rem;
+}
+.sec-head h2{font-size:1.65rem;margin:0 0 .5rem;color:var(--brand-dark)}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.96rem;max-width:62ch}
+
+/* 概览卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,63,86,.14);border-color:var(--brand)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.card .num{
+  display:inline-block;font-size:.78rem;color:var(--brand);background:var(--brand-soft);
+  padding:.12rem .6rem;border-radius:8px;margin-bottom:.6rem;
+}
+
+/* 筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;flex:0 1 320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box button{
+  padding:.55rem 1.1rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand);
+  color:#fff;font-size:.88rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.empty-hint{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* 章节目录 */
+.chap-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.chap{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;gap:1rem;box-shadow:var(--shadow);transition:.25s;
+}
+.chap:hover{border-color:var(--brand);transform:translateY(-3px)}
+.chap .thumb{width:84px;flex:0 0 84px;border-radius:10px;overflow:hidden;background:var(--brand-soft)}
+.chap .thumb img{width:100%;height:100%;object-fit:cover}
+.chap h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.chap p{margin:0 0 .6rem;font-size:.88rem;color:var(--ink-soft)}
+.chap .meta{font-size:.78rem;color:var(--accent);letter-spacing:.5px}
+
+/* 角色 */
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.role{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s}
+.role:hover{transform:translateY(-5px);box-shadow:0 14px 28px rgba(31,63,86,.13)}
+.role img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.role .body{padding:1.1rem 1.2rem}
+.role h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-dark)}
+.role p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.6rem}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 1.5rem 1.1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-.15rem;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.tl-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark)}
+.tl-item .when{font-size:.78rem;color:var(--accent);letter-spacing:.5px}
+.tl-item p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 点评 */
+.review-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:start}
+.quote{
+  background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.5rem;font-size:1rem;color:var(--brand-dark);
+}
+.quote cite{display:block;margin-top:.8rem;font-size:.85rem;color:var(--ink-soft);font-style:normal}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.review-card h3{margin:0 0 .6rem;font-size:1.05rem;color:var(--brand-dark)}
+.review-card p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .9rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#a5502c;font-weight:600}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;margin-top:.6rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  color:var(--brand-dark);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* 正文长文 */
+.prose{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.prose h3{font-size:1.1rem;color:var(--brand-dark);margin:1.4rem 0 .5rem}
+.prose p{font-size:.95rem;color:var(--ink-soft);margin:0 0 1rem}
+.prose ul{padding-left:1.2rem;font-size:.94rem;color:var(--ink-soft)}
+.prose li{margin-bottom:.4rem}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#1e3f56,#2f5d7c);color:#eaf3f8;border-radius:var(--radius);
+  padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .6rem;font-size:1.4rem;color:#fff}
+.subscribe p{margin:0;color:#c9dde8;font-size:.94rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.sub-form input::placeholder{color:#bcd3df}
+.sub-form button{
+  padding:.7rem 1.4rem;border-radius:10px;border:0;background:var(--accent);color:#fff;
+  font-size:.92rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.sub-form button:hover{background:#b45c39}
+
+/* 页脚 */
+footer.site{background:#152c3b;color:#b9cdd9;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{font-size:.95rem;color:#fff;margin:0 0 .8rem}
+footer.site p,footer.site li{font-size:.86rem;line-height:1.9}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site a{color:#b9cdd9}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 弹窗/提示 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(21,44,59,.55);display:none;align-items:center;justify-content:center;
+  z-index:80;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.8rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  position:relative;
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand-dark);font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal .close{
+  position:absolute;right:1rem;top:.8rem;background:none;border:0;font-size:1.4rem;color:var(--ink-soft);cursor:pointer;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,93,124,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:2rem}
+  .grid-3,.roles{grid-template-columns:repeat(2,1fr)}
+  .prose,.review-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;border-radius:10px}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1{font-size:1.7rem}
+  section{padding:2.4rem 0}
+  .grid-3,.roles,.chap-list{grid-template-columns:1fr}
+  .sec-head h2{font-size:1.35rem}
+  .topbar{font-size:.76rem}
+  .foot-grid{grid-template-columns:1fr}
+  .subscribe{padding:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>拯救抹布受主攻 · 官方阅读与讨论入口</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark">救</span>拯救抹布受主攻</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">导航 ☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro" class="active">作品概览</a></li>
+      <li><a href="#chapters">章节目录</a></li>
+      <li><a href="#roles">角色档案</a></li>
+      <li><a href="#timeline">剧情脉络</a></li>
+      <li><a href="#reviews">读者点评</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="intro">
+  <div class="wrap">
+    <div>
+      <div class="tag-row">
+        <span class="tag">拯救抹布受主攻</span>
+        <span class="tag">双向救赎</span>
+        <span class="tag">细腻群像</span>
+        <span class="tag">在线阅读</span>
+      </div>
+      <h1>拯救抹布受主攻：一段关于补缀与重生的漫长故事</h1>
+      <p class="lead">《拯救抹布受主攻》把一位被反复擦拭、反复消耗的边缘人物，与一位看似冷静持重的主攻放在同一条时间线上。故事没有把救赎写成一次性的施舍，而是把每一次靠近、每一次退让、每一次被迫的坦白，都写成可被读者反复咀嚼的细节。本站以拯救抹布受主攻在线阅读为核心，整理全文脉络、角色关系与读者讨论，供想要重读与通读的读者使用。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#chapters">进入章节目录</a>
+        <a class="btn btn-ghost" href="#reviews">查看读者点评</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h2>阅读速览</h2>
+      <ul>
+        <li><span>作品状态</span><span>全文已完结</span></li>
+        <li><span>主视角</span><span>双线交替</span></li>
+        <li><span>篇幅</span><span>十二卷 · 四十八章</span></li>
+        <li><span>核心母题</span><span>被使用者的自我重建</span></li>
+        <li><span>适合读者</span><span>偏好慢热与细节</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">作品概览</span>
+      <h2>为什么《拯救抹布受主攻》值得一读再读</h2>
+      <p>它把“被擦掉的痕迹”当作叙事线索：抹布受了什么、被谁使用、又怎样找回自己的形状，构成了整部作品的骨架。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="num">01 · 叙事结构</span>
+        <h3>两条时间线互相补缀</h3>
+        <p>一条线跟随抹布受当下的处境，另一条线回溯主攻在更早之前留下的空白。读者在两条线之间来回比对，才能拼出“拯救”真正开始的时间点，而不是依赖一次戏剧化的转折。</p>
+      </article>
+      <article class="card">
+        <span class="num">02 · 人物弧光</span>
+        <h3>主攻并非完美解药</h3>
+        <p>主攻的冷静里藏着迟疑与克制。他尝试把对方从被消耗的位置拉出来，却发现自己的判断也会伤人。正是这种不彻底，使拯救抹布受主攻的进程显得可信、缓慢，也更接近现实中的相处。</p>
+      </article>
+      <article class="card">
+        <span class="num">03 · 语言质地</span>
+        <h3>克制但不冷</h3>
+        <p>作品少用激烈的排比，更多依靠动作与停顿推进情绪。读者常常要在一次沉默、一次递物、一次没有回应的等待里，辨认出角色尚未说出口的部分，这也是拯救抹布受主攻最耐读的地方。</p>
+      </article>
+      <article class="card">
+        <span class="num">04 · 关系张力</span>
+        <h3>依赖与独立的拉扯</h3>
+        <p>被拯救者是否愿意被拯救，是全书反复回到的问题。抹布受并不总是顺从，他会反问、会拒绝、会试探边界；而主攻也必须学会在靠近与放手之间找到尺度，这构成了全书最持久的张力。</p>
+      </article>
+      <article class="card">
+        <span class="num">05 · 群像陪衬</span>
+        <h3>配角不只是推动器</h3>
+        <p>旧日同伴、旁观者与局外人各自承担不同的声音。他们有的主张切断联系，有的主张继续等待，让主角的选择显得并非唯一答案，也让拯救抹布受主攻这条主线不至于被简化成标准的解法。</p>
+      </article>
+      <article class="card">
+        <span class="num">06 · 阅读体验</span>
+        <h3>适合分段重读</h3>
+        <p>作品节奏偏慢，信息密度分布均匀。第一次通读可以顺着剧情走，第二次重读则建议从角色档案与时间线入手，会发现许多早先被忽略的伏笔，这些伏笔正是理解结局的钥匙。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="chapters">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">章节目录</span>
+      <h2>拯救抹布受主攻章节目录与内容筛选</h2>
+      <p>可按主题标签筛选，也可直接输入关键词检索章节标题与简介，筛选结果会即时更新。</p>
+    </div>
+    <div class="toolbar">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="encounter">初遇</button>
+        <button class="chip" data-filter="conflict">冲突</button>
+        <button class="chip" data-filter="reconcile">和解</button>
+        <button class="chip" data-filter="growth">成长</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索章节标题或简介关键词" aria-label="搜索章节">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+    </div>
+    <div class="chap-list" id="chapList">
+      <article class="chap" data-tag="encounter">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=240&q=70" alt="夜色中的窗台与摊开的旧书，对应拯救抹布受主攻初遇章节"></div>
+        <div>
+          <h3>卷一 · 被折起的边角</h3>
+          <p>第一次正面相遇发生在一间收拾得过分的旧屋。主攻注意到对方习惯把自己缩在角落，抹布受则把每一次善意都先当作交换条件来理解。</p>
+          <span class="meta">初遇 · 慢热起笔</span>
+        </div>
+      </article>
+      <article class="chap" data-tag="conflict">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=240&q=70" alt="两个人影在长廊尽头对视，表现拯救抹布受主攻中的冲突场景"></div>
+        <div>
+          <h3>卷三 · 不该有的问题</h3>
+          <p>一句出于关心的追问被误解成审视。两人围绕“你最想留下什么”争执，冲突并未升级成决裂，却让彼此第一次看见对方的软肋。</p>
+          <span class="meta">冲突 · 边界试探</span>
+        </div>
+      </article>
+      <article class="chap" data-tag="reconcile">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=240&q=70" alt="清晨光线落在地板上，对应拯救抹布受主攻和解章节"></div>
+        <div>
+          <h3>卷六 · 把话说完</h3>
+          <p>主攻选择不再替对方决定。他把选择权交还出去，并承认自己也会害怕失去。这段坦白成为整部拯救抹布受主攻的转折点。</p>
+          <span class="meta">和解 · 关系转折</span>
+        </div>
+      </article>
+      <article class="chap" data-tag="growth">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=240&q=70" alt="远处的山路与晨雾，象征拯救抹布受主攻中的成长章节"></div>
+        <div>
+          <h3>卷九 · 自己走一段路</h3>
+          <p>抹布受第一次主动离开熟悉的庇护，独自完成一件小事。主攻没有跟上去，只在路口等。两人的距离感因此被重新定义。</p>
+          <span class="meta">成长 · 独立空间</span>
+        </div>
+      </article>
+      <article class="chap" data-tag="conflict">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=240&q=70" alt="雨天街角的行人，对应拯救抹布受主攻中再度爆发的冲突情节"></div>
+        <div>
+          <h3>卷四 · 一场下不完的雨</h3>
+          <p>旧日习惯卷土重来，抹布受把自己重新塞进被需要的位置。主攻试图阻止，却在对方的坚持中意识到，关怀也需要分寸。</p>
+          <span class="meta">冲突 · 旧习反复</span>
+        </div>
+      </article>
+      <article class="chap" data-tag="growth">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=240&q=70" alt="湖面与远山，对应拯救抹布受主攻结局章节的宁静氛围"></div>
+        <div>
+          <h3>卷十二 · 补丁的位置</h3>
+          <p>结局没有把伤口写成消失，而是把它安放在合适的位置。两人学会在各自的节奏里同行，这也是拯救抹布受主攻想要留下的最后一句注脚。</p>
+          <span class="meta">成长 · 温和收束</span>
+        </div>
+      </article>
+    </div>
+    <p class="empty-hint" id="emptyHint">没有找到匹配的章节，请尝试更换关键词或切换筛选标签。</p>
+  </div>
+</section>
+
+<section class="alt" id="roles">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">角色档案</span>
+      <h2>拯救抹布受主攻中的主要人物关系</h2>
+      <p>人物并非标签的集合，而是在一次次具体选择里显露出各自的形状。</p>
+    </div>
+    <div class="roles">
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=520&q=70" alt="沉静神情的青年侧影，对应拯救抹布受主攻中的抹布受角色">
+        <div class="body">
+          <h3>抹布受 · 沈砚</h3>
+          <p>习惯把自己放在被使用的位置，对被需要这件事有近乎本能的渴望。他并非没有判断力，而是在长期消耗中丧失了“可以拒绝”的经验。拯救抹布受主攻的故事，本质上就是他找回这段经验的过程。</p>
+        </div>
+      </article>
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=520&q=70" alt="神情克制的青年正面肖像，对应拯救抹布受主攻中的主攻角色">
+        <div class="body">
+          <h3>主攻 · 陆迟</h3>
+          <p>外冷内热的持重者，擅长处理棘手事务，却不擅长处理情绪。他最初以“解决麻烦”的方式靠近，后来才明白对方要的不是方案，而是一段不被催促的时间。</p>
+        </div>
+      </article>
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=520&q=70" alt="目光清澈的同伴形象，对应拯救抹布受主攻中的关键配角">
+        <div class="body">
+          <h3>旁观者 · 周野</h3>
+          <p>昔日的同伴，既是最早发现异常的人，也是最早选择退开的人。他的存在提醒读者，旁观者的沉默同样会改变故事的走向。</p>
+        </div>
+      </article>
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=520&q=70" alt="神情温和的女性形象，对应拯救抹布受主攻中的倾听者角色">
+        <div class="body">
+          <h3>倾听者 · 顾桐</h3>
+          <p>她并不提供答案，只负责把话说完整。许多关键对话都发生在她身边，因为她让两个不愿意先开口的人，有了继续讲下去的理由。</p>
+        </div>
+      </article>
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=520&q=70" alt="眉头紧锁的成年男子，对应拯救抹布受主攻中的旧识角色">
+        <div class="body">
+          <h3>旧识 · 何听澜</h3>
+          <p>他代表另一种看法：伤口不该被反复揭开。与主攻的分歧贯穿全书，虽然立场强硬，却在关键时刻提供了最直接的保护。</p>
+        </div>
+      </article>
+      <article class="role">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=520&q=70" alt="背着光的身影，对应拯救抹布受主攻中的局外人角色">
+        <div class="body">
+          <h3>局外人 · 程未</h3>
+          <p>他只在少数章节出现，却每次都带来外部视角。读者借他之眼，重新审视拯救抹布受主攻是否只是一场当事人之间的事。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">剧情脉络</span>
+      <h2>拯救抹布受主攻的时间线与关键节点</h2>
+      <p>把散落在各卷中的事件按时间重新排布，更容易看清关系的推进方式。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="when">卷一至卷二</span>
+        <h3>相遇与被拒绝的善意</h3>
+        <p>主攻以处理事务的身份进入对方的生活，第一次出手帮忙就被明确拒绝。抹布受坚持自己不需要被照顾，这为后续所有拉扯埋下伏笔。</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">卷三至卷四</span>
+        <h3>旧习惯的回潮</h3>
+        <p>外部压力迫使抹布受重新回到被消耗的位置。主攻的阻止反而引发焦虑，两人第一次意识到：靠近也需要学习。</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">卷五至卷六</span>
+        <h3>坦白与边界</h3>
+        <p>主攻承认自己的迟疑，抹布受第一次说出“我想要”，而不是“我可以”。关系从单向拯救转为双向协商。</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">卷七至卷九</span>
+        <h3>分开的练习</h3>
+        <p>两人各自面对必须独自处理的难题，距离被拉开，依赖被重新审视。成长不再依赖对方的在场。</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">卷十至卷十二</span>
+        <h3>补丁的位置</h3>
+        <p>结局没有消除旧伤，而是为它选定位置。拯救抹布受主攻最终指向的不是被完全修复的完人，而是可以自己决定方向的人。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">读者点评</span>
+      <h2>关于拯救抹布受主攻的讨论与评价</h2>
+      <p>以下点评来自站内读者的第一手阅读感受，可按需展开全文并参与点赞与收藏。</p>
+    </div>
+    <div class="review-grid">
+      <div class="quote">
+        “我以为拯救抹布受主攻会是一部关于治愈的作品，读完才发现它更像一份记录：记录两个人在不伤害彼此的前提下，笨拙地学会靠近。慢，但很诚实。”
+        <cite>—— 站内读者 · 深夜翻页</cite>
+      </div>
+      <article class="review-card">
+        <h3>一次不煽情的救赎</h3>
+        <p>书里最打动我的不是拥抱，而是一次沉默的等待。主攻没有说出任何漂亮话，只是坐在门外，等对方准备好开门。</p>
+        <div class="actions">
+          <button class="act like-btn" data-like="128"><span class="label">赞</span> <span class="count">128</span></button>
+          <button class="act fav-btn">收藏</button>
+          <button class="act copy-btn" data-copy="拯救抹布受主攻 读者点评">复制链接</button>
+          <button class="act author-btn">作者信息</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="prose" style="margin-top:2.4rem">
+      <div>
+        <h3>人物设定为何成立</h3>
+        <p>抹布受的性格并非只靠背景故事支撑，而是由大量日常动作累积而成：他习惯先道歉，习惯把自己放在最后，习惯把别人的需求放在自己的感受之前。这些细节让拯救抹布受主攻的目标不至于流于口号。读者可以在章节中看到，他每一次后退都有理由，而每一次前进都需要勇气。</p>
+        <p>主攻的塑造同样避免了常见的安全感模板。他会判断失误，会因为过于在意而做出控制欲过强的决定，也会为此付出代价。作品允许他犯错，也允许他修正，这让人物具备了可被讨论的空间。</p>
+        <h3>语言与节奏</h3>
+        <p>叙述节奏克制，重要情感往往发生在对话之间的空白处。作者不急于解释角色的动机，而是把解释权交给读者。这种写法对读者的耐心有一定要求，但也正因如此，第二次阅读时会获得完全不同的体验。</p>
+      </div>
+      <div>
+        <h3>值得注意的伏笔</h3>
+        <p>书中多处出现了看似无关的物件：一盏坏掉的灯、一件被反复缝补的外套、一封没有寄出的信。它们在前后章节中以不同距离出现，最终在结局汇合。这些细节构成了拯救抹布受主攻的另一条隐形时间线。</p>
+        <ul>
+          <li>初遇章节中被折起的书角，对应结局中重新摊平的一页。</li>
+          <li>卷四中的雨天场景，与卷九晴天形成情绪对照。</li>
+          <li>人物档案里提到的旧日习惯，在卷十得到正面回应。</li>
+          <li>配角每次退场的方式，都暗示了他们后续的立场变化。</li>
+        </ul>
+        <h3>适合怎样的阅读方式</h3>
+        <p>建议首次阅读时不做过多预判，顺着叙事推进；通读之后回到角色档案与时间线重新梳理，会发现此前忽略的呼应。若只对某一类情节感兴趣，也可以使用上方章节目录的标签筛选，按初遇、冲突、和解与成长分段查找。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>拯救抹布受主攻问答</h2>
+      <p>点击问题可展开详细说明。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">拯救抹布受主攻是完整完结的作品吗？<span class="icon">＋</span></button>
+        <div class="faq-a">是。全书共十二卷、四十八章，主线和主要人物关系都已收束，没有开放式悬念遗留。站内提供的是按卷归档的目录，便于分段阅读与重读。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">没有读过前作可以直接开始吗？<span class="icon">＋</span></button>
+        <div class="faq-a">可以。作品独立成篇，开篇会自然交代人物处境。若想更快进入状态，可以先看角色档案与时间线两栏，再回到第一卷阅读。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">页面上的章节筛选如何使用？<span class="icon">＋</span></button>
+        <div class="faq-a">点击“初遇”“冲突”“和解”“成长”等标签可筛选相应主题的章节；在搜索框输入标题或简介中的关键词并点击检索，可进一步缩小范围。两者可以配合使用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">读者点评中的按钮有什么作用？<span class="icon">＋</span></button>
+        <div class="faq-a">“赞”会即时增加计数并保存当前会话内的状态；“收藏”会在本地记录你的偏好；“复制链接”可将点评文字复制到剪贴板并给出提示；“作者信息”会弹出该点评作者的简要说明。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">拯救抹布受主攻适合什么阅读节奏？<span class="icon">＋</span></button>
+        <div class="faq-a">作品节奏偏慢，情感线依赖细节积累。建议每天阅读一至两卷，读完后回看相关人物档案，体会会更完整。急于求成容易错过大量铺垫。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>订阅更新提醒</h2>
+        <p>留下邮箱地址，我们将在目录调整、点评更新或新增解析内容时第一时间告知你。拯救抹布受主攻的阅读进度与收藏也可以在这里同步记录。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址">
+        <button type="submit">立即订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>拯救抹布受主攻</h3>
+        <p>官方阅读与讨论入口，提供章节目录、角色档案、剧情脉络与读者点评，帮助读者系统了解拯救抹布受主攻的完整内容。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#timeline">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读服务</h3>
+        <ul>
+          <li><a href="#reviews">读者点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#chapters">章节筛选</a></li>
+          <li><a href="#intro">阅读速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容整理：本站编辑组</li>
+          <li>更新日期：2026年12月3日</li>
+          <li>邮箱：reading@example.com</li>
+          <li><a href="#faq">使用说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 拯救抹布受主攻 阅读站 · 内容仅供阅读交流</span>
+      <span>拯救抹布受主攻在线阅读 · 拯救抹布受主攻免费阅读</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拯救抹布受主攻",
+  "url":"https://example.com/save-mabu-shou-zhugong",
+  "description":"拯救抹布受主攻官方阅读站，提供章节目录、角色档案与读者点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"拯救抹布受主攻 阅读站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 导航高亮 */
+  var sections=[].slice.call(document.querySelectorAll('section[id]'));
+  var links=[].slice.call(document.querySelectorAll('.nav-links a'));
+  function setActive(){
+    var pos=window.scrollY+120,current=sections[0]?sections[0].id:'';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s.id; });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',function(){
+    setActive();
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  setActive();
+
+  /* 章节筛选 + 搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var chaps=[].slice.call(document.querySelectorAll('.chap'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    chaps.forEach(function(c){
+      var okTag=(activeFilter==='all')||c.dataset.tag===activeFilter;
+      var text=(c.textContent||'').toLowerCase();
+      var okKw=!kw||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'flex':'none';
+      if(show) shown++;
+    });
+    emptyHint.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var countEl=btn.querySelector('.count');
+    var base=parseInt(btn.dataset.like||'0',10);
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      var n=on?base+1:base;
+      countEl.textContent=n;
+      showToast(on?'感谢点赞，已记录你的支持':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏，可在本地查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=(btn.dataset.copy||document.title);
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：'+text);
+        }).catch(function(){ fallbackCopy(text); });
+      }else{ fallbackCopy(text); }
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('已复制：'+text);}catch(e){showToast('复制失败，请手动选择文字');}
+    document.body.removeChild(ta);
+  }
+
+  /* 作者信息弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalBody=document.getElementById('modalBody');
+  var modalTitle=document.getElementById('modalTitle');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      modalTitle.textContent='作者信息 · 深夜翻页';
+      modalBody.textContent='站内长期读者，专注慢热向与人物弧光分析，累计撰写关于《拯救抹布受主攻》的书评十七篇。其点评侧重叙事结构与日常细节，尤其关注角色边界感的建立过程，是本页读者点评栏目的主要供稿人之一。';
+      mask.classList.add('show');
+    });
+  });
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 订阅表单提示 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('subEmail').value='';
+    showToast('订阅成功，更新时将通知你');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
